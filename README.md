@@ -60,6 +60,8 @@ Currently active as a **Backend ([Symfony](https://symfony.com/)) Developer & AI
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/Ollama_/_vLLM-000000?style=flat-square&logo=ollama&logoColor=white" alt="vLLM" />
   <img src="https://img.shields.io/badge/Function_Calling-F59E0B?style=flat-square&logo=codeforces&logoColor=white" alt="Tool Calling" />
+  <img src="https://img.shields.io/badge/TypeSafe_Jev-DB2777?style=flat-square&logo=openai&logoColor=white" alt="TypeSafe Jev" />
+  <img src="https://img.shields.io/badge/AI_Diagnostics-0284c7?style=flat-square&logo=speedtest&logoColor=white" alt="AI Diagnostics" />
   <img src="https://img.shields.io/badge/Dedicated_Hardware-374151?style=flat-square&logo=server&logoColor=white" alt="Dedicated Hardware" />
 </p>
 
@@ -128,6 +130,19 @@ Currently active as a **Backend ([Symfony](https://symfony.com/)) Developer & AI
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### ⚡ [jev-ops](https://github.com/nemke82/jev-ops) · [Live Showcase](https://nemke82.github.io/jev-ops/)
+**Extensible AI-powered diagnostics for DevOps & SRE, written in Rust.**
+
+Unstructured operational telemetry in, typed probabilistic decisions out. Built around TypeSafe's Jev flagship model, pluggable declarative YAML packs, and zero-dependency standalone binaries.
+- Real-world log triage (Linux auth/dmesg, K8s events, Docker, Nginx, MySQL, AWS CloudWatch, Azure Monitor, GCP Cloud Run, Terraform plans).
+- Concurrent probabilistic evaluation into typed System One determinations (Choice, Score, Boolean) with calibrated confidence percentages.
+- Standalone execution with embedded packs, automated GitHub Actions multi-platform releases, and native Unix pipeline composition (`jq`, `grep`, `tail`).
+
+`Rust` · `TypeSafe Jev` · `AI Diagnostics` · `SRE` · `DevOps Pipelines` · `Multi-Cloud` · `CLI`
+
+</td>
 <td width="50%" valign="top">
 
 ### 🤖 [Private AI Agent](https://github.com/nemke82) (Enterprise Cybersecurity)
@@ -208,6 +223,19 @@ Linux systems utility that generates optimal PHP-FPM configuration calculated ag
 - Widely adaptable across web hosting environments and e-commerce nodes.
 
 `Linux` · `Shell` · `PHP-FPM` · `Performance Tuning` · `Systems Automation`
+
+</td>
+<td width="50%" valign="top">
+
+### 🗄️ [SQLScale](https://github.com/nemke82/sqlscale)
+**Open-source on-premise RDS-like DBaaS powered by Kubernetes & OpenEBS.**
+
+Automates declarative database-as-a-service deployments on Kubernetes clusters with dedicated storage stacks.
+- Container Attached Storage (CAS) architecture ensuring isolated per-instance I/O.
+- Terraform and Helm automation for turnkey MySQL provisioning and lifecycle operations.
+- Brings public cloud RDS simplicity to bare-metal and private cloud infrastructure.
+
+`Kubernetes` · `OpenEBS` · `Terraform` · `MySQL` · `Storage CAS` · `DBaaS`
 
 </td>
 </tr>
@@ -295,12 +323,12 @@ I value software that solves real operational problems without unnecessary compl
 
 ### 📌 Recommended Pinned Repositories
 
-To showcase the full breadth across systems engineering, Rust, Go, infrastructure, and Magento, the recommended profile pins are:
+To showcase the full breadth across systems engineering, AI diagnostics, Rust, Go, infrastructure, and Magento, the recommended profile pins are:
 
-1. **[magento-doctor](https://github.com/nemke82/magento-doctor)** — Deep diagnostics and performance forensics for Magento 2 in Rust.
-2. **[meshguard](https://github.com/nemke82/meshguard)** — Encrypted peer-to-peer messaging over Meshtastic in Rust.
-3. **[mailshrink](https://github.com/nemke82/mailshrink)** — Storage reclamation for large Dovecot Maildir servers in Go.
-4. **[magento2gitpod](https://github.com/nemke82/magento2gitpod)** — Preconfigured cloud development environments.
+1. **[jev-ops](https://github.com/nemke82/jev-ops)** — Extensible AI-powered diagnostics for DevOps & SRE in Rust.
+2. **[magento-doctor](https://github.com/nemke82/magento-doctor)** — Deep diagnostics and performance forensics for Magento 2 in Rust.
+3. **[meshguard](https://github.com/nemke82/meshguard)** — Encrypted peer-to-peer messaging over Meshtastic in Rust.
+4. **[mailshrink](https://github.com/nemke82/mailshrink)** — Storage reclamation for large Dovecot Maildir servers in Go.
 5. **[sqlscale](https://github.com/nemke82/sqlscale)** — On-premise Database-as-a-Service on Kubernetes/OpenEBS.
 6. **[php-fpm-config](https://github.com/nemke82/php-fpm-config)** — Resource-aware PHP-FPM configuration automation.
 
