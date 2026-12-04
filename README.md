@@ -33,12 +33,66 @@ Whether that means architecting standalone private AI agents on dedicated hardwa
 
 ---
 
+### 🆕 Latest Launches · December 2026
+
+*Three new open-source projects, each with a live website, a 20-second video and a step-by-step guide that your coding agent can follow for you.*
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://magento2-unkernel.pages.dev"><img src="https://raw.githubusercontent.com/nemke82/magento2-unkernel/main/assets/howto-poster.jpg" alt="magento2-unkernel: a Magento store on a Linux desktop inside a browser tab" width="100%" /></a>
+
+#### 🛒 [magento2-unkernel](https://github.com/nemke82/magento2-unkernel)
+**A full Magento 2 store running inside one browser tab.**
+
+Magento 2.4.8 with nginx, PHP, MariaDB, Valkey and OpenSearch on a Linux desktop compiled to WebAssembly. Nothing to install. Run your own Magento project and database in it too, with the network off.
+
+**[▶ Try it live](https://magento2-unkernel.pages.dev)** · [Your own project](https://github.com/nemke82/magento2-unkernel/blob/main/docs/your-project.md)
+
+`WebAssembly` · `Linux` · `Magento 2` · `Cloudflare`
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://nemke82.github.io/colab-serve/"><img src="https://raw.githubusercontent.com/nemke82/colab-serve/main/docs/assets/colab-serve.jpg" alt="colab-serve: rent a Google Colab GPU and serve an LLM on localhost" width="100%" /></a>
+
+#### 🧠 [colab-serve](https://github.com/nemke82/colab-serve)
+**No GPU? Borrow Google's.**
+
+One command rents a Google Colab GPU, from a T4 to a 96 GB G4, and serves an open-weight LLM as your own private OpenAI- and Anthropic-compatible endpoint. Claude Code works with it as is. One more command stops the billing.
+
+**[📖 Guide & video](https://nemke82.github.io/colab-serve/)**
+
+`Google Colab` · `llama.cpp` · `Project Maya` · `Bash`
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://nemke82.github.io/vast-serve/"><img src="https://raw.githubusercontent.com/nemke82/vast-serve/main/docs/assets/vast-serve.jpg" alt="vast-serve: run a 321B model on rented vast.ai GPUs" width="100%" /></a>
+
+#### ⚡ [vast-serve](https://github.com/nemke82/vast-serve)
+**A 321B model on GPUs you rent.**
+
+GLM-5.3-Flash 321B at 70–78 tokens/s on 4× RTX 3090 from vast.ai, as a private endpoint for Claude Code and Codex. Hardware checks before download, resumable installs, and stops confirmed with vast.ai.
+
+**[📖 Guide & video](https://nemke82.github.io/vast-serve/)**
+
+`vast.ai` · `Multi-GPU` · `EXL3` · `Bash`
+
+</td>
+</tr>
+</table>
+
+---
+
 ### 🛡️ Active Engineering Focus: Enterprise AI & Cybersecurity
 
 Currently active as a **Backend ([Symfony](https://symfony.com/)) Developer & AI Engineer** in the **cybersecurity space**, where I architect and build **standalone, company-private AI Agents hosted on dedicated hardware**.
 
 * **On-Premise Private AI Architecture**: Designed and deployed air-gapped, zero-data-leakage autonomous AI Agents running on dedicated bare-metal infrastructure — guaranteeing that proprietary security telemetry, customer documents, and sensitive audit logs never leave the company's private perimeter.
 * **Enterprise Symfony Backend ([symfony.com](https://symfony.com/))**: Engineered robust, high-throughput microservices and API gateways in Symfony to coordinate agentic toolchains, asynchronous queues, and real-time security events.
+* **Private LLM Endpoints on Rented GPUs**: Open-sourced the tooling I use to run large open-weight models on demand — [colab-serve](https://github.com/nemke82/colab-serve) for Google Colab GPUs and [vast-serve](https://github.com/nemke82/vast-serve) for a 321B model on rented multi-GPU machines — reachable only through SSH tunnels to localhost.
 * **Local Inference & Agentic Workflows**: Built retrieval-augmented generation (RAG) pipelines, semantic embeddings, vector database search, and function-calling toolchains for automated security triage and rapid operational diagnostics.
 
 ---
@@ -63,6 +117,10 @@ Currently active as a **Backend ([Symfony](https://symfony.com/)) Developer & AI
   <img src="https://img.shields.io/badge/TypeSafe_Jev-DB2777?style=flat-square&logo=openai&logoColor=white" alt="TypeSafe Jev" />
   <img src="https://img.shields.io/badge/AI_Diagnostics-0284c7?style=flat-square&logo=speedtest&logoColor=white" alt="AI Diagnostics" />
   <img src="https://img.shields.io/badge/Dedicated_Hardware-374151?style=flat-square&logo=server&logoColor=white" alt="Dedicated Hardware" />
+  <img src="https://img.shields.io/badge/llama.cpp-111827?style=flat-square&logo=cplusplus&logoColor=white" alt="llama.cpp" />
+  <img src="https://img.shields.io/badge/Google_Colab_GPUs-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" alt="Google Colab GPUs" />
+  <img src="https://img.shields.io/badge/vast.ai_GPUs-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="vast.ai GPUs" />
+  <img src="https://img.shields.io/badge/Claude_Code_/_Codex-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code and Codex" />
 </p>
 
 </td>
@@ -80,6 +138,8 @@ Currently active as a **Backend ([Symfony](https://symfony.com/)) Developer & AI
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Bash_Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Magento_2-EE672F?style=flat-square&logo=magento&logoColor=white" alt="Magento" />
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 </p>
 
 </td>
@@ -126,7 +186,7 @@ Currently active as a **Backend ([Symfony](https://symfony.com/)) Developer & AI
 
 ---
 
-### 🚀 Featured Engineering Projects
+### 🚀 More Engineering Projects
 
 <table>
 <tr>
@@ -156,6 +216,8 @@ Architected within enterprise cybersecurity to automate security investigations 
 `Symfony` · `Python` · `AI Agents` · `Local LLMs` · `RAG` · `Vector DB` · `Dedicated HW`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🩺 [Magento Doctor](https://github.com/nemke82/magento-doctor)
@@ -169,8 +231,6 @@ A production-oriented CLI for understanding *why* a Magento installation is unhe
 `Rust` · `Magento 2` · `MySQL/MariaDB` · `Tree-sitter AST` · `Performance Forensics`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🔐 [MeshGuard](https://github.com/nemke82/meshguard)
@@ -184,6 +244,8 @@ Rust-based messenger designed around direct off-grid communication through Mesht
 `Rust` · `Meshtastic` · `BLE` · `Protobuf` · `P2P Crypto` · `Cross-platform`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📬 [MailShrink](https://github.com/nemke82/mailshrink)
@@ -195,6 +257,19 @@ Analyzes historical email stored on Maildir servers and transparently compresses
 - Lightweight systems utility designed for production hosting nodes.
 
 `Go` · `Linux Systems` · `Dovecot` · `Maildir` · `Storage Engineering`
+
+</td>
+<td width="50%" valign="top">
+
+### 🗄️ [SQLScale](https://github.com/nemke82/sqlscale)
+**Open-source on-premise RDS-like DBaaS powered by Kubernetes & OpenEBS.**
+
+Automates declarative database-as-a-service deployments on Kubernetes clusters with dedicated storage stacks.
+- Container Attached Storage (CAS) architecture ensuring isolated per-instance I/O.
+- Terraform and Helm automation for turnkey MySQL provisioning and lifecycle operations.
+- Brings public cloud RDS simplicity to bare-metal and private cloud infrastructure.
+
+`Kubernetes` · `OpenEBS` · `Terraform` · `MySQL` · `Storage CAS` · `DBaaS`
 
 </td>
 </tr>
@@ -225,19 +300,6 @@ Linux systems utility that generates optimal PHP-FPM configuration calculated ag
 `Linux` · `Shell` · `PHP-FPM` · `Performance Tuning` · `Systems Automation`
 
 </td>
-<td width="50%" valign="top">
-
-### 🗄️ [SQLScale](https://github.com/nemke82/sqlscale)
-**Open-source on-premise RDS-like DBaaS powered by Kubernetes & OpenEBS.**
-
-Automates declarative database-as-a-service deployments on Kubernetes clusters with dedicated storage stacks.
-- Container Attached Storage (CAS) architecture ensuring isolated per-instance I/O.
-- Terraform and Helm automation for turnkey MySQL provisioning and lifecycle operations.
-- Brings public cloud RDS simplicity to bare-metal and private cloud infrastructure.
-
-`Kubernetes` · `OpenEBS` · `Terraform` · `MySQL` · `Storage CAS` · `DBaaS`
-
-</td>
 </tr>
 </table>
 
@@ -250,6 +312,7 @@ Magento has been a major pillar of my engineering background. Over the years, I'
 `Indexers` · `Crontab Storms` · `MSI Inventory` · `RabbitMQ Asynchronous Processing` · `Redis FPC` · `Varnish` · `OpenSearch 3 / Elasticsearch` · `MySQL 8.4 LTS` · `CI/CD Automation`
 
 #### Public Tooling & Specialized Extensions:
+* **[magento2-unkernel](https://github.com/nemke82/magento2-unkernel)** — A full Magento 2 store in a browser tab, on Linux in WebAssembly ([live demo](https://magento2-unkernel.pages.dev)). Runs your own project and database too.
 * **[Magento Doctor](https://github.com/nemke82/magento-doctor)** — Rust-powered static analysis and forensics.
 * **[Magento2Gitpod](https://github.com/nemke82/magento2gitpod)** — Ephemeral cloud-based Magento development stack.
 * **Magento CLI Sitemap Generator** — High-performance out-of-process sitemap generation.
@@ -286,6 +349,7 @@ I approach troubleshooting from the **entire stack** rather than treating each l
 ### 🤝 Areas I Can Help With
 
 - **AI & Autonomous Agent Systems**: Designing and deploying **standalone private AI agents on dedicated hardware** with local LLMs (Ollama, vLLM, Hugging Face) for strict confidentiality, RAG document search, and custom agentic toolchains.
+- **Private LLM Infrastructure**: Large open-weight models on rented or on-demand GPUs (Colab, vast.ai) as private OpenAI- and Anthropic-compatible endpoints for coding agents such as Claude Code and Codex.
 - **Enterprise Backend Engineering**: High-throughput microservices, API architecture, and systems engineering in **[Symfony](https://symfony.com/)**, **Python**, **Rust**, and **Go**.
 - **Magento / Adobe Commerce**: Enterprise architecture, custom extension audits, performance forensics, and version migrations.
 - **Linux Infrastructure & Web Hosting**: Dedicated servers, private clouds, high-availability hosting architectures (cPanel, CloudLinux, LiteSpeed, Nginx).
@@ -323,14 +387,14 @@ I value software that solves real operational problems without unnecessary compl
 
 ### 📌 Recommended Pinned Repositories
 
-To showcase the full breadth across systems engineering, AI diagnostics, Rust, Go, infrastructure, and Magento, the recommended profile pins are:
+To showcase the newest launches together with the systems, AI and Magento tooling, the recommended profile pins are:
 
-1. **[jev-ops](https://github.com/nemke82/jev-ops)** — Extensible AI-powered diagnostics for DevOps & SRE in Rust.
-2. **[magento-doctor](https://github.com/nemke82/magento-doctor)** — Deep diagnostics and performance forensics for Magento 2 in Rust.
-3. **[meshguard](https://github.com/nemke82/meshguard)** — Encrypted peer-to-peer messaging over Meshtastic in Rust.
-4. **[mailshrink](https://github.com/nemke82/mailshrink)** — Storage reclamation for large Dovecot Maildir servers in Go.
-5. **[sqlscale](https://github.com/nemke82/sqlscale)** — On-premise Database-as-a-Service on Kubernetes/OpenEBS.
-6. **[php-fpm-config](https://github.com/nemke82/php-fpm-config)** — Resource-aware PHP-FPM configuration automation.
+1. **[magento2-unkernel](https://github.com/nemke82/magento2-unkernel)** — A Magento 2 store inside a browser tab, on Linux in WebAssembly.
+2. **[colab-serve](https://github.com/nemke82/colab-serve)** — Rent a Google Colab GPU and serve an LLM as a private endpoint.
+3. **[vast-serve](https://github.com/nemke82/vast-serve)** — A 321B model on rented vast.ai GPUs for Claude Code and Codex.
+4. **[jev-ops](https://github.com/nemke82/jev-ops)** — Extensible AI-powered diagnostics for DevOps & SRE in Rust.
+5. **[magento-doctor](https://github.com/nemke82/magento-doctor)** — Deep diagnostics and performance forensics for Magento 2 in Rust.
+6. **[meshguard](https://github.com/nemke82/meshguard)** — Encrypted peer-to-peer messaging over Meshtastic in Rust.
 
 ---
 
